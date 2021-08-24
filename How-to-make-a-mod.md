@@ -24,7 +24,13 @@ For example, to replace an emblem texture file (.dds) in `<steam>\F1 2021\2021_a
               - cstm_badge_large
                 - emblem
                   - emblem_chandelier.erp `this is a folder`
-                    - textures
+                    - textures [`read below`](#other-types)
                       - `emblem_chandelier.ttf.dds`
 
 I know, I know. It looks ugly, but this allows modding **ANY** file in F1 game without having to worry about mistakenly replace an original file.
+
+### File types
+EasyERPMod supports 3 file types, the example above shows `textures` folder where you put *.dds files, here are supported types and their corresponding folders:
+- Pkg Files: `packages`
+- Textures: `textures`
+- XML Files: `xmls`
