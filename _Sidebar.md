@@ -1,1 +1,2 @@
-- [How to make a mod]()
+- [How to make a mod](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod)
+  - [Find & Replace](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod#find--replace-text-based-files)
