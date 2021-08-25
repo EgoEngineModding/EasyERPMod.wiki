@@ -60,10 +60,19 @@ The structure for the file is as follow:
             "SearchType": "<Regex or Exact>",
             "SearchFor": "<string to be replaced>",
             "ReplaceWith": "<string to replace>"
+          },
+          {
+            ... Another SearchType, SearchFor, ReplaceWith object
           }
         ]
+      },
+      {
+        ... Another FileName, Tasks array
       }
     ]
+  },
+  {
+    ... Another ErpFilePath, Tasks array
   }
 ]
 ```
@@ -88,3 +97,11 @@ An example ERP file that modifies Ferrari car's slip stream:
   }
 ]
 ```
+
+- `ErpFilePath` is a string contains the path to an ERP file, relative to F1 game folder (remember to put double back-slash instead of one).
+- `FileName` is the XML or JSON file name, you can use Ego ERP Archiver to view the name. The extension (.xml, .json) is optional.
+- `SearchType` can be "Regex" or "Exact".
+  - For "Regex", `SearchFor` is a string represent the expression. I recommend using [Regexr](https://regexr.com/) to test yours.
+  - For "Exact", `SearchFor` is the exact string to look for in the file.
+- `SearchFor` **IS** case-sensitive
+- `ReplaceWith` is a string to replace the result of `SearchFor`. Note: no regex applied here -> no groups
