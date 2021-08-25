@@ -10,13 +10,16 @@ At this point, you should see "Selected mod: `<name of your mod>`" and an empty 
 
 To add files to your mod, follow the steps below in "Game Directory Explorer" window:
 1. Click "Set F1 Game Folder". Paste the path of F1 game and click "Save" `only need to do once`
+
+![](https://i.imgur.com/Pavj84h.png)
+
 2. Expand folders and find an ERP file you want to mod
 3. Click on the file. A popup will ask to confirm.
 4. Click yes to export files into your mod folder.
 
-![](https://i.imgur.com/Pavj84h.png)
-
 ![](https://i.imgur.com/WZL03qj.png)
+
+***! Attention people: You should delete the files you don't mod to speed up import process, otherwise it will take ages to load all files!***
 # Manual way
 ## Where to put a mod
 By default, a mod is a folder stored in `_MODS` folder where EasyERPMod is.
@@ -31,8 +34,6 @@ To create a new mod, simply create a folder inside `_MODS`
 
 ## ERP file replace
 EasyERPMod simplify import/export process after you have exported the file you want. That means you will still rely on [Ego ERP Archiver](https://p2t5r.itch.io/ego-erp-archiver) to find the file you want and export it.
-
-> _In the future, I will also create an app to simplify this process_
 
 For example, to replace an emblem texture file (.dds) in `<steam>\F1 2021\2021_asset_groups\ui_package\texture_arrays\customisation\cstm_badge_large\emblem\emblem_chandelier.erp`, extract texture file `emblem_chandelier.ttf.dds` to:
 - EasyERPMod
