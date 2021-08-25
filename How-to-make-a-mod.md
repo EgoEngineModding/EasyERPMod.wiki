@@ -1,4 +1,24 @@
-# Where to put a mod
+# EasyERPExplorer
+1. Start `EasyERPExplorer.exe` and you will see 2 windows, "Game Directory Explorer" and "Mods Explorer".
+2. Click on "Create new mod" in "Mods Explorer" window
+3. Type in the name of the new mod
+4. Click "Create"
+
+![](https://i.imgur.com/Eu7Ae3w.png)
+
+At this point, you should see "Selected mod: `<name of your mod>`" and an empty tree view.
+
+To add files to your mod, follow the steps below in "Game Directory Explorer" window:
+1. Click "Set F1 Game Folder". Paste the path of F1 game and click "Save" `only need to do once`
+2. Expand folders and find an ERP file you want to mod
+3. Click on the file. A popup will ask to confirm.
+4. Click yes to export files into your mod folder.
+
+![](https://i.imgur.com/Pavj84h.png)
+
+![](https://i.imgur.com/WZL03qj.png)
+# Manual way
+## Where to put a mod
 By default, a mod is a folder stored in `_MODS` folder where EasyERPMod is.
 
 An example folder structure:
@@ -9,7 +29,7 @@ An example folder structure:
 
 To create a new mod, simply create a folder inside `_MODS`
 
-# ERP file replace
+## ERP file replace
 EasyERPMod simplify import/export process after you have exported the file you want. That means you will still rely on [Ego ERP Archiver](https://p2t5r.itch.io/ego-erp-archiver) to find the file you want and export it.
 
 > _In the future, I will also create an app to simplify this process_
@@ -30,7 +50,7 @@ For example, to replace an emblem texture file (.dds) in `<steam>\F1 2021\2021_a
 
 I know, I know. It looks ugly, but this allows modding **ANY** file in F1 game without having to worry about mistakenly replace an original file.
 
-## File types
+### File types
 EasyERPMod supports 3 file types, the example above shows `textures` folder where you put *.dds files, here are supported types and their corresponding folders:
 - Pkg Files: `packages`
 - Textures: `textures`
