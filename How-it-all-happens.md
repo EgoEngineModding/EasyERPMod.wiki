@@ -4,7 +4,7 @@ Eg. If `ferrari.erp.original` is found, delete `ferrari.erp` file -> rename `fer
 1. For each mod found, copy all files which are not in `*.erp` folders to their corresponding game folders. Files that already exist will be backed up.
 1. For each `*.erp` folder found in each mod:
    1. Backup ERP file
-   1. Import files pkgs, textures and xml files to corresponding ERP file in game folder
+   1. Import pkgs, textures and xml files to corresponding ERP file in game folder
 1. For each entry in `FindReplace.json` file, search and replace texts based on the task specified.
 1. Start the game
 1. Wait for game to exit
