@@ -1,5 +1,0 @@
-- [How to make a mod](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod)
-  - [EasyERPExplorer](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod#easyerpexplorer)
-    - [Find & Replace](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod#find--replace-text-files)
-  - [Manual way](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod#manual-way)
-    - [Find & Replace](https://github.com/ducng99/EasyERPMod/wiki/How-to-make-a-mod#find--replace-text-based-files)
