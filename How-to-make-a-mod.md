@@ -150,7 +150,7 @@ An example ERP file that modifies Ferrari car's slip stream:
 - `ErpFilePath` is a string contains the path to an ERP file, relative to F1 game folder (remember to put double back-slash instead of one).
 - `FileName` is the XML or JSON file name, you can use Ego ERP Archiver to view the name. The extension (.xml, .json) is optional.
 - `SearchType` can be "Regex" or "Exact".
-  - For "Regex", `SearchFor` is a string represent the expression. I recommend using [RegExr](https://regexr.com/) to test yours.
+  - For "Regex", `SearchFor` is a string represent the expression. I recommend using [RegExr](https://regexr.com/) to test yours. Regex can be useful if you don't know a part of the text you are looking for.
   - For "Exact", `SearchFor` is the exact string to look for in the file.
 - `SearchFor` **IS** case-sensitive
-- `ReplaceWith` is a string to replace the result of `SearchFor`. Note: no regex applied here -> no groups
+- `ReplaceWith` is a string to replace the result of `SearchFor`. Note: no regex applied here -> no regex groups
