@@ -13,4 +13,4 @@ Eg. If `ferrari.erp.original` is found, delete `ferrari.erp` file -> rename `fer
 If for some reason you close ERPLoader window while playing, you can run:
 
     ERPLoader.exe /cleanOnly
-to restore backed up files without starting to modify again (run only step 1)
+to restore backed up files without starting to modify again (run only step 1). There should be a file called `Cleanup.bat` which executes the command above in your folder.
