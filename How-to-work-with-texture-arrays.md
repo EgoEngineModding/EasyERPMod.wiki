@@ -13,7 +13,7 @@ For example, `overrides.icons.spinners.texarray` texture in ERP file will be exp
 
 You can modify and delete files that you don't need.
 
-After saving your `.dds` file, simply run `ERPLoader.exe` and it's done!
+Your `.dds` files will be imported back into texture array when running `ERPLoader.exe` - to load all mods
 
 # Manual way
 When extracting using Ego ERP Archiver, you will get 1 file for the texture you are viewing, the file name will be, eg. `overrides.icons.spinners.texarray.dds`. You will have to rename it with the corresponding index, eg. `overrides.icons.spinners.texarray.0.dds` and put it in `textures` folder to make it work.
