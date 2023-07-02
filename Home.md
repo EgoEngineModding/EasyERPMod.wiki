@@ -7,6 +7,6 @@ If you look at the sidebar, you will find wiki pages which might be useful to yo
 # Installation
 1. Download Latest Release
 1. Unzip whereever you like
-1. Install [.NET 5 Runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
+1. Install [.NET 6 Runtime](https://dotnet.microsoft.com/download/dotnet/6.0/runtime)
 1. Start EasyERPExplorer.exe
-1. Click Set F1 game path and update path to F1 game. Click Save
+1. Click "Set F1 game path" button on top left and update path to where your F1 game is installed. Click "Save"
